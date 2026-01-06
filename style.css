@@ -1,0 +1,169 @@
+body {
+  font-family: 'Poppins', sans-serif; 
+  background: #fff5fa; 
+  padding-top: 80px; 
+  color: #333;
+  line-height: 1.6; 
+  margin: 0;
+}
+
+.brand-text {
+  font-family: 'Pacifico', cursive; 
+  color: #ff5fa2 !important; 
+  font-size: 26px; 
+}
+
+.hero-section {
+  background: linear-gradient(120deg, #ffd1e8, #ffe6f2); 
+  padding: 100px 0; 
+}
+
+.hero-text h1 {
+  font-weight: 800; 
+  font-size: 48px;
+  color: #ff5fa2;
+}
+
+.hero-text p {
+  font-size: 18px; 
+  margin-top: 15px; 
+}
+
+.hero-img {
+  max-width: 420px; 
+  width: 100%; /* Responsive */
+}
+
+
+.section-padding {
+  padding: 80px 0; /* Biar tiap section punya jarak */
+}
+
+.section-title {
+  color: #ff5fa2; 
+  font-weight: 700; 
+  font-size: 32px; 
+  margin-bottom: 20px; 
+  text-align: center;
+}
+
+.section-desc {
+  max-width: 700px; 
+  margin: auto; 
+  font-size: 16px; 
+  text-align: center; 
+  line-height: 1.8; 
+  color: #555; 
+}
+
+
+#about .section-desc {
+  max-width: 800px;        
+  margin: 30px auto 0;     
+  line-height: 1.8;        
+  text-align: justify;      
+  font-size: 16px;          
+  color: #333;              
+  padding: 0 15px;          
+}
+
+/* Buat list biar rapi */
+#about .section-desc ul {
+  text-align: left;         /* List tetap rata kiri */
+  margin: 15px 0 25px 20px; /* Kasih jarak sama paragraf */
+  padding-left: 20px;       
+  list-style-type: disc;    
+  color: #555;              
+}
+
+#about .section-desc ul li {
+  margin-bottom: 10px;      /* Jarak antar item */
+  line-height: 1.6;        
+}
+
+
+#about h5 {
+  color: #ff5fa2;          
+  font-weight: 700;         
+  margin-top: 25px;         
+  margin-bottom: 10px;      
+}
+
+
+.bg-soft-pink {
+  background: #ffe6f2; 
+}
+
+.product-box {
+  min-width: 280px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Biar hover halus */
+}
+
+.product-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(255, 95, 162, 0.3);
+}
+
+.product-box .price {
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.btn-buy {
+  background: #ff5fa2;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-buy:hover {
+  background: #e6007e;
+}
+
+
+.gallery-img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.gallery-img:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 12px 28px rgb(244, 143, 207);
+}
+
+
+.contact-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.contact-card input,
+.contact-card textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+
+.footer {
+  background: #ff5fa2;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
